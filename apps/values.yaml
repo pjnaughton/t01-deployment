@@ -32,17 +32,21 @@ services:
 
   t01-epics-pvcs:
     enabled: true
+    remove: true
     targetRevision: main
     labels:
       description:
   t01-epics-opis:
     enabled: true
+    remove: true
     targetRevision: main
     labels:
       description:
   t01-epics-gateways:
-  ts0001:
+    remove: true
+  t01-d2dcc:
     enabled: true
+    remove: true
     targetRevision: main
     labels:
       description:

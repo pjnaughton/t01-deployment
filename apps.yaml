@@ -2,7 +2,7 @@ apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
   name: t01
-  namespace: accelerator
+  namespace: ygn40972
   finalizers:
     - resources-finalizer.argocd.argoproj.io/background
     - resources-finalizer.argocd.argoproj.io/foreground
@@ -10,7 +10,7 @@ spec:
   project: accelerator
   destination:
     name: argus
-    namespace: accelerator
+    namespace: ygn40972
   source:
     path: apps
     repoURL: https://github.com/pjnaughton/t01-deployment
